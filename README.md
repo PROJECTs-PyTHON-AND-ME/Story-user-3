@@ -1,6 +1,3 @@
-<<<<<<< HEAD
-# Story-user-3
-=======
 # Inventory Management System.
 
 ## Description.
@@ -76,4 +73,3 @@ Exiting inventory
 - Statistics include totals, averages, and featured products.
 - Code commented to explain each section.
 - Error handling for invalid files and entries.
->>>>>>> 7baee7c (Feat: New Files and Repository)
